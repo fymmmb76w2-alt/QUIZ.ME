@@ -51,7 +51,7 @@ cd studying-agent
 **Turn on / off, update (optionally automatic), change settings, remove**
 
 ```bash
-~/.studying-agent/control.sh autoupdate ~/.studying-agent on   # automatic updates from GitHub releases (off by default)
+~/.studying-agent/control.sh autoupdate ~/.studying-agent on   # automatic updates from GitHub releases (on by default)
 ~/.studying-agent/control.sh off            # stop the agent (also after reboot); `on` starts it, `status` shows it
 ./studying-agent/setup.sh --control         # clickable on/off panel (the normal setup also ends with it)
 git pull && ./setup.sh                      # change settings (current values are the defaults)
