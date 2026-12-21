@@ -48,9 +48,10 @@ cd studying-agent
 2. Give `/bin/bash` **Full Disk Access** (System Settings → Privacy & Security → Full Disk Access), otherwise macOS blocks background reads of iCloud, Desktop or Documents folders.
 3. Drop a test file with a question into the folder and wait about a minute.
 
-**Turn on / off, update, change settings, remove**
+**Turn on / off, update (optionally automatic), change settings, remove**
 
 ```bash
+~/.studying-agent/control.sh autoupdate ~/.studying-agent on   # automatic updates from GitHub releases (off by default)
 ~/.studying-agent/control.sh off            # stop the agent (also after reboot); `on` starts it, `status` shows it
 ./studying-agent/setup.sh --control         # clickable on/off panel (the normal setup also ends with it)
 git pull && ./setup.sh                      # change settings (current values are the defaults)
