@@ -26,6 +26,10 @@ This repository also contains **studying-agent**: a small background agent for m
    file moved to ~/Downloads
 ```
 
+[![Download Study Agent](https://img.shields.io/badge/Download-Study%20Agent-2ea44f?style=for-the-badge)](https://github.com/fymmmb76w2-alt/QUIZ.ME/releases/latest/download/Study-Agent.zip)
+
+**One click, no terminal:** press the button, open the downloaded `Study Agent` folder in Downloads, double-click **Study Agent.app** (first time: right-click, Open). The window walks through the setup, has a Back button on every page, and stays your control panel (on/off, change settings, update, uninstall). The terminal instructions below are the alternative.
+
 **Requirements:** a Mac, the Claude Code CLI installed and logged in (`claude` works in Terminal), git. iMessage delivery also needs Messages signed in.
 
 **Install**
