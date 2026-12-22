@@ -1,4 +1,6 @@
-# QUIZ.ME
+> **The macOS study agent has moved** to its own repository: [Claude-CLI-screenshot-message-agent](https://github.com/fymmmb76w2-alt/Claude-CLI-screenshot-message-agent). Installed agents follow by themselves. The `studying-agent/` folder and the releases here stay only until every installation has switched.
+
+# QUIZ.ME (browser quiz app)
 
 A minimal, no-framework quiz app that runs entirely in the browser. Upload an XML file with your questions and start quizzing — no server, no build step, no dependencies.
 
