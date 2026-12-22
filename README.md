@@ -30,17 +30,21 @@ This repository also contains **studying-agent**: a small background agent for m
 
 **One click, no terminal:** press the button, open the downloaded `Study Agent` folder in Downloads, double-click **Study Agent.app** (first time: right-click, Open). The window walks through the setup, has a Back button on every page, and stays your control panel (on/off, change settings, update, uninstall). The terminal instructions below are the alternative.
 
-**Requirements:** a Mac, the Claude Code CLI installed and logged in (`claude` works in Terminal), git. iMessage delivery also needs Messages signed in.
+**Requirements:** a Mac and a Claude account. The terminal command below installs git and Claude Code if they are missing; **Study Agent.app** needs Claude Code already installed and signed in. iMessage delivery also needs Messages signed in.
 
 **Install**
 
 ```bash
-git clone https://github.com/fymmmb76w2-alt/quiz.me.git
-cd quiz.me
-git checkout claude/funny-pasteur-p7faj7   # until it is merged
-cd studying-agent
-./setup.sh
+curl -fsSL https://raw.githubusercontent.com/fymmmb76w2-alt/QUIZ.ME/claude/funny-pasteur-p7faj7/studying-agent/bootstrap.sh -o /tmp/study-agent.sh && bash /tmp/study-agent.sh
 ```
+
+The command installs whatever is missing and waits for each step before the next one:
+
+1. **git:** if it is missing, Apple's installer window opens. Click Install; the script waits until it is done.
+2. **Claude Code:** if it is missing or signed out, a second Terminal window opens, installs it and starts the sign-in in your browser. The first window waits, then continues.
+3. **Study agent:** it is downloaded to `~/quiz.me` (another folder: put `STUDY_AGENT_DIR="/full/path"` before `bash`) and the setup menu opens.
+
+If something is interrupted, run the same command again; finished steps are skipped. macOS may warn that a pasted command could be malware. The warning is generic for commands that download and run a script, and it is a good habit to check: read [`bootstrap.sh`](studying-agent/bootstrap.sh) first, or use the download button instead.
 
 `./setup.sh` is an interactive, mouse-clickable menu: it asks how answers should be delivered, lets you pick the folder in a Finder window, lets you pick a tutor guide (`studying-agent/guides/`), and then installs the background agent. Then:
 
