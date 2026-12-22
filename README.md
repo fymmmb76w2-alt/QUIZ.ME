@@ -57,7 +57,7 @@ If something is interrupted, run the same command again; finished steps are skip
 ```bash
 ~/.studying-agent/control.sh autoupdate ~/.studying-agent on   # automatic updates from GitHub releases (on by default)
 ~/.studying-agent/control.sh off            # stop the agent (also after reboot); `on` starts it, `status` shows it
-./studying-agent/setup.sh --control         # clickable on/off panel (the normal setup also ends with it)
+./studying-agent/setup.sh --control         # control panel: on/off, change settings, update now (opens by itself after the setup)
 git pull && ./setup.sh                      # change settings (current values are the defaults)
 ./update.sh ~/.studying-agent               # pull and reinstall with the stored settings
 ~/.studying-agent/uninstall.sh              # remove the agent (logs are kept)
